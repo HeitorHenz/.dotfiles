@@ -26,18 +26,6 @@
   },
   "ssh_connections": [
     {
-      "host": "vps-br",
-      "username": "root",
-      "args": [],
-      "projects": [
-        {
-          "paths": [
-            "/root/dev"
-          ]
-        }
-      ]
-    },
-    {
       "host": "prod-server",
       "args": [],
       "projects": [
