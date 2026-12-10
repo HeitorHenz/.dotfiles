@@ -23,3 +23,6 @@
 !**/.var/app/dev.zed.Zed/config/zed/settings.json
 !**/.var/app/dev.zed.Zed/config/zed/keymap.json
 .changelog-1.5
+
+# Ignore DMS plugin repos (managed installs)
+**/.repos/
