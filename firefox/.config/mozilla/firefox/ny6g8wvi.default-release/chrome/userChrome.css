@@ -1,0 +1,34 @@
+/* Frosted browser chrome on Hyprland.
+   Hyprland does the blur; these rules only make the chrome transparent. */
+
+/* Window base: Firefox paints the opaque theme frame and gradient on body. */
+#main-window,
+#main-window > body {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+#main-window {
+  --lwt-accent-color: transparent !important;
+  --lwt-accent-color-inactive: transparent !important;
+  --toolbox-background-image: none !important;
+}
+
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar,
+#tabbrowser-tabs,
+#tabbrowser-arrowscrollbox,
+.tab-background {
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+#navigator-toolbox {
+  border-bottom: none !important;
+  /* Frosted tint for legibility over busy wallpapers.
+     Lower the alpha (e.g. 0.35) for more transparency. */
+  background-color: rgba(18, 17, 20, 0.65) !important;
+}
