@@ -93,6 +93,10 @@
       ],
       "rightWidgets": [
         {
+          "id": "dankPomodoroTimer",
+          "enabled": true
+        },
+        {
           "id": "privacyIndicator",
           "enabled": true
         },
@@ -488,6 +492,9 @@
   "dashOptions": {
     "media": {
       "artStyle": "square"
+    },
+    "calendar": {
+      "weekends": true
     }
   },
   "blurBorderOpacity": 0.35,
@@ -499,7 +506,7 @@
   "hyprlandLayoutBorderSize": 0,
   "showSeconds": false,
   "showWeekNumber": false,
-  "firstDayOfWeek": 1,
+  "firstDayOfWeek": 0,
   "windSpeedUnit": "ms",
   "useAutoLocation": false,
   "density": "comfortable",
@@ -507,5 +514,33 @@
   "fadeToDpmsEnabled": false,
   "lockBeforeSuspend": true,
   "powerMenuDefaultAction": "reboot",
-  "keybindsFloatingWindow": true
+  "keybindsFloatingWindow": true,
+  "avatarRing": "none",
+  "dashCards": [
+    {
+      "id": "clock",
+      "w": 2,
+      "h": 1
+    },
+    {
+      "id": "weather",
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "notifications",
+      "w": 3,
+      "h": 5
+    },
+    {
+      "id": "calendar",
+      "w": 3,
+      "h": 3
+    },
+    {
+      "id": "media",
+      "w": 3,
+      "h": 1
+    }
+  ]
 }

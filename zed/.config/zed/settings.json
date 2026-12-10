@@ -1,4 +1,7 @@
 {
+  "edit_predictions": {
+    "mode": "subtle"
+  },
   "search": {
     "button": false
   },
@@ -28,9 +31,33 @@
       "args": [],
       "projects": [
         {
-          "paths": ["/root/dev"],
-        },
-      ],
+          "paths": [
+            "/root/dev"
+          ]
+        }
+      ]
+    },
+    {
+      "host": "prod-server",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/root/dev"
+          ]
+        }
+      ]
+    },
+    {
+      "host": "staging-server",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/root/dev"
+          ]
+        }
+      ]
     }
   ],
   "agent_servers": {
@@ -45,8 +72,18 @@
     }
   },
   "agent": {
+    "sandbox_permissions": {
+      "allow_unsandboxed": true
+    },
+    "tool_permissions": {
+      "tools": {
+        "terminal": {
+          "default": "allow"
+        }
+      }
+    },
     "dock": "right",
-    "default_profile": "ask",
+    "default_profile": "write",
     "default_model": {
       "effort": "max",
       "provider": "deepseek",
