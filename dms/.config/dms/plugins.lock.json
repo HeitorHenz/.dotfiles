@@ -5,6 +5,11 @@
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankPomodoroTimer",
       "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
+    },
+    "quickCapture": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "quickCapture",
+      "commit": "5ede7cb6f8ebda0493f70244c60c63a8714e1210"
     }
   }
 }

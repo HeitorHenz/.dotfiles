@@ -85,6 +85,10 @@
           "id": "notepadButton",
           "enabled": false,
           "overflowMode": "section"
+        },
+        {
+          "id": "quickCapture",
+          "enabled": false
         }
       ],
       "centerWidgets": [
@@ -127,7 +131,7 @@
       "innerPadding": 2,
       "bottomGap": 0,
       "transparency": 0,
-      "widgetTransparency": 0.8,
+      "widgetTransparency": 0.65,
       "squareCorners": false,
       "noBackground": false,
       "maximizeWidgetIcons": false,
@@ -447,7 +451,7 @@
   "blurBorderEnabled": false,
   "blurEnabled": true,
   "blurBorderSeeded": true,
-  "blurStrength": 36,
+  "blurStrength": 32,
   "floatingWindowTitleBars": false,
   "focusRingWidth": 1.5,
   "floatingWindowSyncGlobal": true,
@@ -542,5 +546,12 @@
       "w": 3,
       "h": 1
     }
-  ]
+  ],
+  "hyprlandBlurProportional": false,
+  "hyprlandGlowEnabled": false,
+  "hyprlandWobbleEnabled": false,
+  "hyprlandWobbleIntensity": 88,
+  "hyprlandWobbleMass": 225,
+  "hyprlandMotionBlurEnabled": false,
+  "hyprlandMotionBlurSamples": 57
 }

@@ -4,5 +4,14 @@
     "workDuration": "30",
     "showBarText": true,
     "longBreakFrequency": 3
+  },
+  "screenRecorderYS": {
+    "enabled": true
+  },
+  "quickCapture": {
+    "enabled": true,
+    "recordMic": true,
+    "micDevice": "default_input",
+    "recordingBackend": "gpu-screen-recorder"
   }
 }
