@@ -1,10 +1,10 @@
 {
   "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
-  "name": "Gruvbox Frosted",
+  "name": "Gruvbox Topbar",
   "author": "custom",
   "themes": [
     {
-      "name": "Gruvbox Dark Frosted",
+      "name": "Gruvbox Dark Topbar",
       "appearance": "dark",
       "style": {
         "accents": [
@@ -22,18 +22,18 @@
         "border.selected": "#303a36ff",
         "border.transparent": "#00000000",
         "border.disabled": "#544c48ff",
-        "elevated_surface.background": "#3a3735B6",
-        "surface.background": "#3a3735B6",
-        "background": null,
-        "element.background": "#3a3735B6",
-        "element.hover": "#494340B6",
-        "element.active": "#5b524cB6",
-        "element.selected": "#5b524cB6",
-        "element.disabled": "#3a3735B6",
+        "elevated_surface.background": "#3a3735ff",
+        "surface.background": "#3a3735ff",
+        "background": "#4c4642ff",
+        "element.background": "#3a3735ff",
+        "element.hover": "#494340ff",
+        "element.active": "#5b524cff",
+        "element.selected": "#5b524cff",
+        "element.disabled": "#3a3735ff",
         "drop_target.background": "#c5b59780",
         "ghost_element.background": "#00000000",
         "ghost_element.hover": "#494340ff",
-        "ghost_element.active": "#5b524cB6",
+        "ghost_element.active": "#5b524cff",
         "ghost_element.selected": "#5b524cff",
         "ghost_element.disabled": "#3a3735ff",
         "text": "#fbf1c7ff",
@@ -46,7 +46,7 @@
         "icon.disabled": "#998b78ff",
         "icon.placeholder": "#c5b597ff",
         "icon.accent": "#83a598ff",
-        "status_bar.background": "#4c4642B6",
+        "status_bar.background": "#4c4642ff",
         "title_bar.background": "#4c4642B6",
         "title_bar.inactive_background": "#3a3735B6",
         "toolbar.background": "#282828B6",
@@ -55,7 +55,7 @@
         "tab.active_background": "#282828B6",
         "search.match_background": "#83a59866",
         "search.active_match_background": "#c09f3f66",
-        "panel.background": "#3a3735B6",
+        "panel.background": "#3a3735ff",
         "panel.focused_border": "#83a598ff",
         "pane.focused_border": null,
         "scrollbar.thumb.active_background": "#83a598ac",
@@ -65,9 +65,9 @@
         "scrollbar.track.background": "#00000000",
         "scrollbar.track.border": "#373432ff",
         "editor.foreground": "#ebdbb2ff",
-        "editor.background": "#282828B6",
-        "editor.gutter.background": "#282828B6",
-        "editor.subheader.background": "#3a3735B6",
+        "editor.background": "#282828ff",
+        "editor.gutter.background": "#282828ff",
+        "editor.subheader.background": "#3a3735ff",
         "editor.active_line.background": "#3a3735bf",
         "editor.highlighted_line.background": "#3a3735ff",
         "editor.line_number": "#6e6b5e",
@@ -78,7 +78,7 @@
         "editor.active_wrap_guide": "#fbf1c71a",
         "editor.document_highlight.read_background": "#83a5981a",
         "editor.document_highlight.write_background": "#92847466",
-        "terminal.background": "#282828B6",
+        "terminal.background": "#282828ff",
         "terminal.foreground": "#ebdbb2ff",
         "terminal.bright_foreground": "#fbf1c7ff",
         "terminal.dim_foreground": "#766b5dff",
@@ -431,7 +431,7 @@
             "font_weight": null
           }
         },
-        "background.appearance": "blurred"
+        "background.appearance": "transparent"
       }
     }
   ]
