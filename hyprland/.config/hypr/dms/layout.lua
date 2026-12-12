@@ -13,6 +13,12 @@ hl.config({
 			size = 5,
 			passes = 2,
 		},
+		wobble = {
+			enabled = true,
+			intensity = 0.25,
+			stiffness = 500,
+			mass = 0.65,
+		},
 	},
 })
 
