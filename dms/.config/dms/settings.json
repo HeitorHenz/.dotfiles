@@ -89,6 +89,10 @@
         {
           "id": "quickCapture",
           "enabled": false
+        },
+        {
+          "id": "runningApps",
+          "enabled": true
         }
       ],
       "centerWidgets": [
@@ -490,7 +494,7 @@
     },
     {
       "id": "settings",
-      "enabled": false
+      "enabled": true
     }
   ],
   "dashOptions": {
@@ -549,9 +553,11 @@
   ],
   "hyprlandBlurProportional": false,
   "hyprlandGlowEnabled": false,
-  "hyprlandWobbleEnabled": false,
-  "hyprlandWobbleIntensity": 88,
-  "hyprlandWobbleMass": 225,
+  "hyprlandWobbleEnabled": true,
+  "hyprlandWobbleIntensity": 25,
+  "hyprlandWobbleMass": 65,
   "hyprlandMotionBlurEnabled": false,
-  "hyprlandMotionBlurSamples": 57
+  "hyprlandMotionBlurSamples": 57,
+  "hyprlandWobbleStiffness": 500,
+  "hyprlandWobbleDamping": 12
 }
