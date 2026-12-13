@@ -71,7 +71,8 @@
           "runningAppsCompactMode": true,
           "runningAppsCurrentWorkspace": true,
           "launcherLogoCustomPath": "/home/h/Pictures/Red_star.svg.png",
-          "launcherLogoColorOverride": ""
+          "launcherLogoColorOverride": "",
+          "barMaxVisibleRunningApps": 0
         },
         {
           "id": "music",
@@ -89,10 +90,6 @@
         {
           "id": "quickCapture",
           "enabled": false
-        },
-        {
-          "id": "runningApps",
-          "enabled": true
         }
       ],
       "centerWidgets": [
