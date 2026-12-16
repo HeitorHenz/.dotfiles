@@ -4,12 +4,12 @@
     "dankPomodoroTimer": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankPomodoroTimer",
-      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
+      "commit": "174dc5a5c2f34c477c5ec058813ef0759e6b6916"
     },
     "quickCapture": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "quickCapture",
-      "commit": "5ede7cb6f8ebda0493f70244c60c63a8714e1210"
+      "commit": "aa909d79ad0dfe70c39a02d836aa96b32e483abc"
     }
   }
 }
