@@ -132,7 +132,7 @@
       "innerPadding": 2,
       "bottomGap": 0,
       "transparency": 0,
-      "widgetTransparency": 0.65,
+      "widgetTransparency": 0.2,
       "squareCorners": false,
       "noBackground": false,
       "maximizeWidgetIcons": false,
