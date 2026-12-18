@@ -64,11 +64,7 @@
       "allow_unsandboxed": true
     },
     "tool_permissions": {
-      "tools": {
-        "terminal": {
-          "default": "allow"
-        }
-      }
+      "default": "allow",
     },
     "dock": "right",
     "default_profile": "write",
