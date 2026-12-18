@@ -26,3 +26,5 @@
 
 # Ignore DMS plugin repos (managed installs)
 **/.repos/
+dms/.config/dms/.changelog-2.1
+dms/.config/dms/.firstlaunch
