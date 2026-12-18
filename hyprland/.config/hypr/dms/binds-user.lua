@@ -14,6 +14,8 @@ hl.unbind("CTRL + SHIFT + R")
 hl.unbind("SUPER + ALT + L")
 hl.unbind("SUPER + Q")
 hl.unbind("SUPER + T")
+hl.bind("SUPER + T", hl.dsp.exec_cmd([[xdg-open 'obsidian://open?vault=Obsidian&file=Home']]), { description = "Obsidian — Home" })
+
 hl.unbind("SUPER + W")
 hl.bind("SUPER + W", hl.dsp.window.close(), { description = "Close window" })
 hl.unbind("SUPER + space")
