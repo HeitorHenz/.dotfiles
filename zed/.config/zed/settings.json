@@ -67,7 +67,7 @@
       "default": "allow",
     },
     "dock": "right",
-    "default_profile": "write",
+    "default_profile": "ask",
     "default_model": {
       "effort": "max",
       "provider": "deepseek",
@@ -104,11 +104,6 @@
   "centered_layout": {
     "right_padding": 0.05,
     "left_padding": 0.05,
-  },
-  "icon_theme": {
-    "mode": "dark",
-    "light": "Colored Zed Icons Theme Dark",
-    "dark": "Colored Zed Icons Theme Dark",
   },
   "buffer_font_family": "Fira Code",
   "ui_font_size": 18,
